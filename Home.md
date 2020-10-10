@@ -1,6 +1,6 @@
 Here are the current commands:
 | Command  | Description | Cost |
-| ------------- | ------------- |
+| ------------- | ------------- | ------- |
 | !slow | Slows down the player movement  | 10 |
 | !speed | Speeds up the player  | 10 |
 | !launch | Launch the player upwards  | 10 |
