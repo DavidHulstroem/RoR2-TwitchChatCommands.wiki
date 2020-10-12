@@ -10,4 +10,8 @@ Here are the current commands:
 | !randomsurvivor| Turn the player into a random survivor for the rest of the game | 225 |
 | !noheal | Turn off any form of healing for a short duration | 90 |
 | !tank | Give a ton of HP but very low damage for a short duration | 100 |
+| !cloakall | Make every enemy on the map invisible for a short duration | 100 |
+| !healall | Heal everything on the map, includes player | 90 |
+| !buff | Give the player a random buff for a short duration, can also be a bad effect | 60 |
+| !artifact | Add a random artifact for some time | 120 |
 
