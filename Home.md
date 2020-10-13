@@ -15,4 +15,6 @@ Here are the current commands:
 | !buff | Give the player a random buff for a short duration, can also be a bad effect | 60 |
 | !artifact | Add a random artifact for some time | 120 |
 | !mountain | Add a stack of mountain to the current stage | 80 |
+| !boss | Spawns a boss | 90 |
+| !ambush| Spawn a lot of enemies around the player | 120 |
 
