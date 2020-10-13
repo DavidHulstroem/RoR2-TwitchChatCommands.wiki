@@ -14,4 +14,5 @@ Here are the current commands:
 | !healall | Heal everything on the map, includes player | 90 |
 | !buff | Give the player a random buff for a short duration, can also be a bad effect | 60 |
 | !artifact | Add a random artifact for some time | 120 |
+| !mountain | Add a stack of mountain to the current stage | 80 |
 
